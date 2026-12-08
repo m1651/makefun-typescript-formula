@@ -1,0 +1,1 @@
+{"description":"A small program that writes out a reusable prompt formula for shipping a clean, zero-bug TypeScript app in a single pass.","license":"MIT","main":"main.ts","name":"one-shot-typescript-prompt-formula","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
